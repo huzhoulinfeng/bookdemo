@@ -1,0 +1,14 @@
+{
+  "resources": [
+    {
+      "id": "res_db6fda81d54f",
+      "name": "test_doc.txt",
+      "type": "file",
+      "path": "data/uploads/res_694af8ddc6ef.txt",
+      "checked": true,
+      "status": "ready",
+      "chunk_count": 1,
+      "created_at": "2026-04-22T16:32:40Z"
+    }
+  ]
+}

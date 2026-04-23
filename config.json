@@ -1,0 +1,15 @@
+{
+  "openai_api_key": "sk-CqcVU8RYIagmWelAuwqYvPCOWknKFjEsGKZmcDq5rv7RRSm0",
+  "openai_base_url": "https://llm.onerouter.pro/v1",
+  "openai_model": "anthropic/claude-opus-4.7",
+  "embedding_model": "text-embedding-3-small",
+  "chunk_size": 500,
+  "chunk_overlap": 50,
+  "top_k": 5,
+  "max_file_size_mb": 50,
+  "allowed_extensions": [".pdf", ".docx", ".txt"],
+  "data_dir": "data",
+  "upload_dir": "data/uploads",
+  "chroma_dir": "data/chroma_db",
+  "resources_file": "data/resources.json"
+}
